@@ -1,0 +1,6 @@
+[submodule "backend_TechCol"]
+	path = backend_TechCol
+	url = git@github.com:nicorioso/Backend_TechCol.git
+[submodule "frontend_TechCol"]
+	path = frontend_TechCol
+	url = git@github.com:nicorioso/frontend_TechCol.git
